@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @manishmandal55
 - 👀 I’m interested in programming world
 - 🌱 I’m currently learning bsc.csit
-- 💞️
+- 💞️node.js
 - 📫 
 
 <!---
